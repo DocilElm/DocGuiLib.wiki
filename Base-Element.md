@@ -69,7 +69,7 @@ class ButtonElement extends BaseElement {
             // Trigger the custom event set by the user
             // If the user set the [shouldCancel] param to true
             // then this function will return 1 which then will cancel the following code
-            // this is to ensure that the custom set event by the dev (aka the bottom animation in this case)
+            // this is to ensure that the custom set event by the dev (aka the button animation in this case)
             // is cancelled
             if (this._triggerEvent(this.onMouseClick, comp, event) === 1) return
             
