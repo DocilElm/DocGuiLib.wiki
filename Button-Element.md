@@ -21,7 +21,7 @@ const exampleButton = new ButtonElement("test", 1, 5, 80, 8)
     // Adding a custom click event to trigger whenever this button is clicked
     .onMouseClickEvent(() => ChatLib.chat("test 1"))
 
-// You can use the built-in class to render the button in the screen
+// You can use the [HandleGui] class to render the button in the screen
 // Creating a new gui with the given params and setting the command
 const gui = new HandleGui("data/DefaultColors.json").setCommand("testdoc")
     // Drawing the button itself
