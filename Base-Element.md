@@ -1,7 +1,7 @@
 ### What does it do ?
 this element is mostly used internally and it's purpose is to hold everything together
 [Source code](https://github.com/DocilElm/DocGuiLib/blob/main/DocGuiLib/elements/Base.js)
-### Handles:
+### Handles
   + Position of the element
   + Size of the element
   + Custom events of the element (e.g onMouseClickEvent, onMouseReleaseEvent)
@@ -46,7 +46,7 @@ class ButtonElement extends BaseElement {
      * @returns {Button}
      */
     _create(colorScheme) {
-        // If the main class [Handler] gives a color scheme
+        // If the main class [HandleGui] gives a color scheme
         // then we set that to this class's color scheme in case we don't have any set
         if (!this.colorScheme) this.setColorScheme(colorScheme)
 
@@ -87,7 +87,7 @@ class ButtonElement extends BaseElement {
             })
         })
 
-        // Return the main component so that the [Handler] class can set it as a children
+        // Return the main component so that the [HandleGui] class can set it as a children
         return this.button
     }
 }
